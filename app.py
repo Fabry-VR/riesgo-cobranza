@@ -90,3 +90,4 @@ st.caption(
     "⚠️ Este simulador es una aproximación académica. "
     "No reemplaza modelos estadísticos o de machine learning."
 )
+
