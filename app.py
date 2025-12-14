@@ -1,7 +1,7 @@
 import streamlit as st
 import numpy as np
 
-st.set_page_config(page_title="Simulador de Riesgo de Cobranza", layout="wide")
+st.set_page_config(page_title="Riesgo de Cobranza", layout="wide")
 
 st.title("📊 Riesgo de Cobranza")
 st.markdown(
@@ -66,11 +66,11 @@ def calcular_riesgo():
 # ============================
 # BOTÓN
 # ============================
-if st.button("🔍 Simular riesgo de cobranza", use_container_width=True):
+if st.button("🔍 Obtener riesgo de cobranza", use_container_width=True):
 
     score = calcular_riesgo()
 
-    st.subheader("📌 Resultado de la simulación")
+    st.subheader("📌 Resultados")
     st.metric("Score de riesgo", f"{score:.2f}")
 
     if score < 40:
@@ -87,7 +87,8 @@ if st.button("🔍 Simular riesgo de cobranza", use_container_width=True):
         st.markdown("El cliente presenta **alto riesgo de incumplimiento**.")
 
 st.caption(
-    "⚠️ Este simulador es una aproximación académica. "
+    "⚠️ Esta app es una aproximación académica. "
     "No reemplaza modelos estadísticos o de machine learning."
 )
+
 
